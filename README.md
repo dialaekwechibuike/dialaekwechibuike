@@ -14,9 +14,9 @@
 ---
 
 ### 👨‍💻 About Me
-I'm an AI Automation Intern at Erste Hausverwaltung GmbH in Köln, looking for a full time junior role in AI automation, workflow automation or software integration.
-
-In my own projects I look for work people repeat by hand and build something that does it for them, mostly with n8n. Before tech, I ran operations at a lounge in Nigeria and worked in warehouses, logistics and events in Berlin while studying for my Master's.
+Business graduate working at the interface of business teams and IT, using AI and automation to improve data quality and
+speed up processes. I analyse processes, translate requirements into automated workflows, and critically evaluate AI
+outputs with a structured framework before anything goes live.
 
 * 🎓 **Education:** M.A. European Business Management, TH Wildau
 * 🌍 **Languages:** English (native), German (B2)
