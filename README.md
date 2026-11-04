@@ -1,9 +1,9 @@
-<h1 align="center">Hi there, I'm Chibuike Dialaekwe 👋</h1>
-<h3 align="center">Supply Chain Analyst | Automating Workflows & Optimizing Global Operations</h3>
+<h1 align="center">Hi, I'm Chibuike Dialaekwe 👋</h1>
+<h3 align="center">Junior AI and Workflow Automation | Software Integration</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Berlin%2C%20Germany-cyan?style=for-the-badge&logo=google-maps"/>
-  <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank">
+  <img src="https://img.shields.io/badge/Location-K%C3%B6ln%2C%20Germany-cyan?style=for-the-badge&logo=google-maps"/>
+  <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="https://chibuike-analytics.tech" target="_blank">
@@ -13,40 +13,49 @@
 
 ---
 
-### 👨‍💻 About Me & My Approach
-Operations don't have to rely on guesswork. I specialize in bridging the massive gap between operations and data analytics by **building custom automations to enhance daily workflows**. Whether it's removing manual inventory tasks or predicting supply chain risks, I structure raw data so businesses can make decisions faster.
+### 👨‍💻 About Me
+I'm an AI Automation Intern at Erste Hausverwaltung GmbH in Köln, looking for a full time junior role in AI automation, workflow automation or software integration.
 
-* 🚀 **My Superpower:** Using **Python** and **SQL** to automate messy, repetitive supply chain workflows so teams can focus on strategy.
-* 🔭 **Currently Building:** My [Supply Chain Analytics Portfolio](https://chibuike-analytics.tech) containing 20 live, interactive data tools.
-* 🌱 **Specialties:** Demand Forecasting, Inventory Safety Stock, Logistics Routing, and Procurement Analysis.
-* 📫 **Reach me at:** [My LinkedIn](https://linkedin.com/in/chibuike-dialaekwe-15582b248)
+In my own projects I look for work people repeat by hand and build something that does it for them, mostly with n8n. Before tech, I ran operations at a lounge in Nigeria and worked in warehouses, logistics and events in Berlin while studying for my Master's.
+
+* 🎓 **Education:** M.A. European Business Management, TH Wildau
+* 🌍 **Languages:** English (native), German (B2)
+* 📫 **Reach me at:** [LinkedIn](https://www.linkedin.com/in/chibuike-dialaekwe/)
 
 ---
 
-### 🛠 Tech Stack & Core Skills
+### 🚀 My Own Projects
+* **n8n Nebenkostenassistent:** reads Google Sheets, creates one PDF per tenant, emails it and logs every send. My own hands on work.
+* **n8n housing search pipeline:** ScraperAPI, Python and JavaScript code nodes, and AI ranking.
+* **AI Replenishment Copilot:** XGBoost forecast plus an AI agent. Cut a simulated planning task from 4 hours to 45 minutes.
+* **Python evaluation script:** evaluates Claude API classifiers with LangSmith test datasets.
+* **Live web tools:** browser tools built with Claude Code and Codex. I set the problem and the AI wrote the code.
+
+---
+
+### 🛠 Tools I Work With
 
 <p align="center">
-  <br>
-  <strong>Workflow Automation & Data Science</strong> <br>
+  <strong>AI</strong> <br>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+  <br><br>
+  <strong>Automation and Integration</strong> <br>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Webhooks-6E40C9?style=for-the-badge" />
+  <br><br>
+  <strong>Code</strong> <br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <br><br>
-  <strong>Dashboards & Visualization</strong> <br>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black" />
-  <br><br>
-  <strong>Supply Chain Focus Areas</strong> <br>
-  <img src="https://img.shields.io/badge/Automation-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Logistics-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Inventory_Management-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Predictive_Forecasting-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
 
-### 📊 Check out my featured Work!
-I've engineered over 20 supply chain dashboards from scratch, focusing on real-world datasets and AI integrations. 
-
-👉 **You can interact with all of them right here: [Chibuike-Analytics.tech](https://chibuike-analytics.tech)**
+### 📊 See My Work
+👉 **[chibuike-analytics.tech](https://chibuike-analytics.tech)**
