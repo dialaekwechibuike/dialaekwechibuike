@@ -2,7 +2,7 @@
 <h3 align="center">Junior AI and Workflow Automation | Software Integration</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-K%C3%B6ln%2C%20Germany-cyan?style=for-the-badge&logo=google-maps"/>
+  <img src="https://img.shields.io/badge/Location-Berlin%2C%20Germany-cyan?style=for-the-badge&logo=google-maps"/>
   <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
@@ -18,7 +18,7 @@ Business graduate working at the interface of business teams and IT, using AI an
 speed up processes. I analyse processes, translate requirements into automated workflows, and critically evaluate AI
 outputs with a structured framework before anything goes live.
 
-* 🎓 **Education:** M.A. European Business Management, TH Wildau
+* 🎓 **Education:** M.A. European Management, TH Wildau
 * 🌍 **Languages:** English (native), German (B2)
 * 📫 **Reach me at:** [LinkedIn](https://www.linkedin.com/in/chibuike-dialaekwe/)
 
@@ -29,7 +29,7 @@ outputs with a structured framework before anything goes live.
 * **n8n housing search pipeline:** ScraperAPI, Python and JavaScript code nodes, and AI ranking.
 * **AI Replenishment Copilot:** XGBoost forecast plus an AI agent. Cut a simulated planning task from 4 hours to 45 minutes.
 * **Python evaluation script:** evaluates Claude API classifiers with LangSmith test datasets.
-* **Live web tools:** browser tools built with Claude Code and Codex. I set the problem and the AI wrote the code.
+* **Live web tools:** browser tools built with Claude Code and Codex. I set the problem and the requirements.
 
 ---
 
